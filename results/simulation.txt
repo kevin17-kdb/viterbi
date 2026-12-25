@@ -1,0 +1,6 @@
+group 0  bits=7808  hard_errors=0  soft_errors=0
+group 1  bits=7808  hard_errors=153  soft_errors=0
+group 2  bits=7808  hard_errors=1689  soft_errors=395
+group 3  bits=7808  hard_errors=3115  soft_errors=2108
+PASS 256 frames per core, 62464 bit comparisons, 4664 gaps, 10223 stalls, 3 aborts
+sim/tb.sv:76: $finish called at 1121000000 (1ps)

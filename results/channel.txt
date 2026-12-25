@@ -1,0 +1,4 @@
+sigma=0  bits=7808  hard_errors=0  soft_errors=0
+sigma=0.7  bits=7808  hard_errors=153  soft_errors=0
+sigma=0.9  bits=7808  hard_errors=1689  soft_errors=395
+sigma=1.1  bits=7808  hard_errors=3115  soft_errors=2108
